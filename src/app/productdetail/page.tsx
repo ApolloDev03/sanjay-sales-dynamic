@@ -41,6 +41,13 @@ function ProductDetailContent({ slug }: { slug: string }) {
             items: (group.items ?? []).filter(item => hasContent(item.label) && hasContent(item.value)),
         }))
         .filter(group => hasContent(group.heading) && group.items.length > 0);
+    const moreProductDetails =
+        (detail?.more_product_details ?? [])
+            .filter(
+                item =>
+                    hasContent(item.title) &&
+                    hasContent(item.description)
+            );
     const faqs = (product?.faqs ?? [])
         .filter(faq => hasContent(faq.question) && hasContent(faq.answer))
         .map(faq => ({ id: faq.id, question: faq.question, answer: faq.answer }));
@@ -219,119 +226,214 @@ function ProductDetailContent({ slug }: { slug: string }) {
                         TECHNICAL SPECIFICATIONS
                     ================================================== */}
 
-                    {specifications.length > 0 && <section
-                        className="product-open-section product-specification-section"
-                        data-aos="fade-up"
-                    >
+                    {specifications.length > 0 &&
+                        <section
+                            className="product-open-section product-specification-section"
+                            data-aos="fade-up"
+                        >
 
-                        <div className="product-section-heading">
+                            <div className="product-section-heading">
 
-                            <span>
-                                Product Data
-                            </span>
-
-
-                            <h2>
-
-                                Technical
-
-                                <strong>
-                                    Specifications
-                                </strong>
-
-                            </h2>
-
-                        </div>
+                                <span>
+                                    Product Data
+                                </span>
 
 
-                        <div className="product-specification-groups">
+                                <h2>
 
-                            {
-                                specifications.map(
-                                    (
-                                        group,
-                                        groupIndex
-                                    ) => (
+                                    Technical
 
-                                        <div
-                                            className="product-specification-group"
-                                            key={groupIndex}
-                                        >
+                                    <strong>
+                                        Specifications
+                                    </strong>
 
-                                            <div className="product-specification-group-heading">
+                                </h2>
 
-                                                <span></span>
-
-                                                <h3>
-                                                    {group.heading.trim().split(/\s+/).map((word, index) => (
-                                                        <span
-                                                            key={index}
-                                                            className={
-                                                                index > 0
-                                                                    ? "product-specification-red-word"
-                                                                    : ""
-                                                            }
-                                                        >
-                                                            {word}
-
-                                                            {index < group.heading.trim().split(/\s+/).length - 1
-                                                                ? "\u00A0"
-                                                                : ""}
-                                                        </span>
-                                                    ))}
-                                                </h3>
-
-                                            </div>
+                            </div>
 
 
-                                            <div className="product-specification-list">
+                            <div className="product-specification-groups">
 
-                                                {
-                                                    group.items.map(
-                                                        (
-                                                            specification,
-                                                            itemIndex
-                                                        ) => (
+                                {
+                                    specifications.map(
+                                        (
+                                            group,
+                                            groupIndex
+                                        ) => (
 
-                                                            <div
-                                                                className="product-specification-row"
-                                                                key={itemIndex}
+                                            <div
+                                                className="product-specification-group"
+                                                key={groupIndex}
+                                            >
+
+                                                <div className="product-specification-group-heading">
+
+                                                    <span></span>
+
+                                                    <h3>
+                                                        {group.heading.trim().split(/\s+/).map((word, index) => (
+                                                            <span
+                                                                key={index}
+                                                                className={
+                                                                    index > 0
+                                                                        ? "product-specification-red-word"
+                                                                        : ""
+                                                                }
                                                             >
+                                                                {word}
 
-                                                                <div className="product-specification-label">
+                                                                {index < group.heading.trim().split(/\s+/).length - 1
+                                                                    ? "\u00A0"
+                                                                    : ""}
+                                                            </span>
+                                                        ))}
+                                                    </h3>
 
-                                                                    {
-                                                                        specification.label
-                                                                    }
+                                                </div>
+
+
+                                                <div className="product-specification-list">
+
+                                                    {
+                                                        group.items.map(
+                                                            (
+                                                                specification,
+                                                                itemIndex
+                                                            ) => (
+
+                                                                <div
+                                                                    className="product-specification-row"
+                                                                    key={itemIndex}
+                                                                >
+
+                                                                    <div className="product-specification-label">
+
+                                                                        {
+                                                                            specification.label
+                                                                        }
+
+                                                                    </div>
+
+
+                                                                    <div className="product-specification-value">
+
+                                                                        {
+                                                                            specification.value
+                                                                        }
+
+                                                                    </div>
 
                                                                 </div>
 
-
-                                                                <div className="product-specification-value">
-
-                                                                    {
-                                                                        specification.value
-                                                                    }
-
-                                                                </div>
-
-                                                            </div>
-
+                                                            )
                                                         )
-                                                    )
-                                                }
+                                                    }
+
+                                                </div>
 
                                             </div>
 
-                                        </div>
-
+                                        )
                                     )
-                                )
-                            }
+                                }
 
-                        </div>
+                            </div>
 
-                    </section>}
+                        </section>
+                    }
+
+                    {/* =================================================
+                        MORE PRODUCT DETAILS
+                    ================================================== */}
+
+                    {
+                        moreProductDetails.length > 0 && (
+
+                            <section
+                                className="product-open-section product-more-details-section"
+                                data-aos="fade-up"
+                            >
+
+                                {
+                                    moreProductDetails.map(
+                                        (
+                                            detailItem,
+                                            index
+                                        ) => (
+
+                                            <div
+                                                className="product-more-detail-item"
+                                                key={detailItem.id ?? index}
+                                            >
+
+                                                {/* TITLE */}
+
+                                                <div className="product-more-detail-heading">
+
+                                                    <h3>
+
+                                                        {
+                                                            detailItem.title
+                                                                .trim()
+                                                                .split(/\s+/)
+                                                                .map(
+                                                                    (
+                                                                        word,
+                                                                        wordIndex
+                                                                    ) => (
+
+                                                                        <span
+                                                                            key={wordIndex}
+                                                                            className={
+                                                                                wordIndex > 0
+                                                                                    ? "product-more-detail-red-word"
+                                                                                    : ""
+                                                                            }
+                                                                        >
+
+                                                                            {word}
+
+                                                                            {
+                                                                                wordIndex <
+                                                                                    detailItem.title
+                                                                                        .trim()
+                                                                                        .split(/\s+/)
+                                                                                        .length - 1
+                                                                                    ? "\u00A0"
+                                                                                    : ""
+                                                                            }
+
+                                                                        </span>
+
+                                                                    )
+                                                                )
+                                                        }
+
+                                                    </h3>
+
+                                                </div>
+
+
+                                                {/* HTML CONTENT */}
+
+                                                <div
+                                                    className="product-more-detail-content"
+                                                    dangerouslySetInnerHTML={{
+                                                        __html:
+                                                            detailItem.description,
+                                                    }}
+                                                />
+
+                                            </div>
+
+                                        )
+                                    )
+                                }
+
+                            </section>
+
+                        )
+                    }
 
 
                     {/* =================================================

@@ -8558,3 +8558,455 @@ body {
         gap: 35px
     }
 }
+
+
+/* =========================================================
+   MORE PRODUCT DETAILS
+========================================================= */
+
+.product-more-details-section {
+    width: 100%;
+}
+
+
+/* =========================================================
+   SINGLE DETAIL ITEM
+========================================================= */
+
+.product-more-detail-item {
+    width: 100%;
+
+    margin-bottom: 42px;
+}
+
+
+.product-more-detail-item:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   DETAIL TITLE
+   SAME CREATIVE STYLE AS SPECIFICATION HEADINGS
+========================================================= */
+
+.product-more-detail-heading {
+    margin-bottom: 20px;
+}
+
+
+.product-more-detail-heading h3 {
+    margin: 0;
+
+    padding:
+        11px 20px 11px 22px;
+
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    min-width: 240px;
+
+    color:
+        var(--ss-white);
+
+    font-family:
+        "Bebas Neue",
+        sans-serif;
+
+    font-size: 28px;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    letter-spacing: .5px;
+
+    text-transform: uppercase;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(215,25,32,.12),
+            rgba(215,25,32,.03) 68%,
+            transparent 100%
+        );
+
+    border-bottom:
+        1px solid
+        rgba(240,42,50,.28);
+
+    overflow: hidden;
+}
+
+
+/* LEFT ACCENT */
+
+.product-more-detail-heading h3::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 4px;
+    height: 100%;
+
+    background:
+        var(--ss-red);
+
+    box-shadow:
+        0 0 12px
+        rgba(240,42,50,.35);
+}
+
+
+/* BOTTOM RED LINE */
+
+.product-more-detail-heading h3::after {
+    content: "";
+
+    position: absolute;
+
+    left: 22px;
+    bottom: 0;
+
+    width: 44px;
+    height: 2px;
+
+    background:
+        var(--ss-red-light);
+
+    transition:
+        width .35s ease;
+}
+
+
+.product-more-detail-item:hover
+.product-more-detail-heading h3::after {
+    width: 95px;
+}
+
+
+/* AFTER FIRST WORD RED */
+
+.product-more-detail-red-word {
+    color:
+        var(--ss-red-light);
+}
+
+
+/* =========================================================
+   HTML CONTENT
+========================================================= */
+
+.product-more-detail-content {
+    width: 100%;
+
+    color:
+        var(--ss-text);
+
+    font-family:
+        "Manrope",
+        sans-serif;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   FIGURE FROM EDITOR
+========================================================= */
+
+.product-more-detail-content figure {
+    width: 100%;
+
+    margin:
+        0;
+
+    padding:
+        0;
+
+    overflow-x:
+        auto;
+
+    overflow-y:
+        hidden;
+
+    background:
+        transparent;
+
+    -webkit-overflow-scrolling:
+        touch;
+}
+
+
+/* custom scrollbar */
+
+.product-more-detail-content figure::-webkit-scrollbar {
+    height: 7px;
+}
+
+
+.product-more-detail-content figure::-webkit-scrollbar-track {
+    background:
+        #0b1624;
+}
+
+
+.product-more-detail-content figure::-webkit-scrollbar-thumb {
+    background:
+        var(--ss-red);
+
+    border-radius:
+        10px;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.product-more-detail-content table {
+    width: 100%;
+
+    min-width: 850px;
+
+    border-collapse:
+        collapse;
+
+    border:
+        1px solid
+        rgba(255,255,255,.10);
+
+    background:
+        #0b1624;
+
+    color:
+        var(--ss-text);
+
+    font-family:
+        "Manrope",
+        sans-serif;
+}
+
+
+/* =========================================================
+   TABLE HEAD
+========================================================= */
+
+.product-more-detail-content thead {
+    background:
+        #132238;
+}
+
+
+.product-more-detail-content thead tr {
+    border-top:
+        2px solid
+        var(--ss-red);
+}
+
+
+.product-more-detail-content th {
+    padding:
+        15px 18px;
+
+    color:
+        var(--ss-white) !important;
+
+    background:
+        #132238 !important;
+
+    border:
+        1px solid
+        rgba(255,255,255,.10) !important;
+
+    text-align:
+        left;
+
+    vertical-align:
+        middle;
+
+    font-size:
+        12px;
+
+    font-weight:
+        800;
+
+    line-height:
+        1.5;
+
+    letter-spacing:
+        .3px;
+
+    white-space:
+        nowrap;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.product-more-detail-content td {
+    padding:
+        14px 18px;
+
+    color:
+        #b8c0cc !important;
+
+    background:
+        #0d1826 !important;
+
+    border:
+        1px solid
+        rgba(255,255,255,.08) !important;
+
+    font-size:
+        13px;
+
+    line-height:
+        1.6;
+
+    vertical-align:
+        middle;
+
+    transition:
+        color .25s ease,
+        background .25s ease;
+}
+
+
+/* ALTERNATE ROW */
+
+.product-more-detail-content tbody tr:nth-child(even) td {
+    background:
+        #101d2d !important;
+}
+
+
+/* HOVER */
+
+.product-more-detail-content tbody tr:hover td {
+    color:
+        var(--ss-white) !important;
+
+    /* background:#d719200a !important; */
+}
+
+
+/* REMOVE API / EDITOR DEFAULT TABLE COLOR */
+
+.product-more-detail-content table,
+.product-more-detail-content tbody,
+.product-more-detail-content tr,
+.product-more-detail-content td,
+.product-more-detail-content th {
+    border-color:
+        rgba(255,255,255,.10) !important;
+}
+
+
+.product-more-detail-content table * {
+    color:
+        inherit;
+}
+
+
+/* =========================================================
+   NORMAL EDITOR CONTENT SUPPORT
+   FOR FUTURE MORE_PRODUCT_DETAILS
+========================================================= */
+
+.product-more-detail-content p {
+    margin:
+        0 0 15px;
+
+    color:
+        var(--ss-text);
+}
+
+
+.product-more-detail-content ul,
+.product-more-detail-content ol {
+    margin:
+        15px 0;
+
+    padding-left:
+        22px;
+}
+
+
+.product-more-detail-content img {
+    max-width:
+        100%;
+
+    height:
+        auto;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .product-more-detail-item {
+        margin-bottom:
+            32px;
+    }
+
+
+    .product-more-detail-heading h3 {
+        min-width:
+            0;
+
+        max-width:
+            100%;
+
+        padding:
+            10px 16px 10px 18px;
+
+        font-size:
+            23px;
+    }
+
+
+    .product-more-detail-heading h3::after {
+        left:
+            18px;
+    }
+
+
+    .product-more-detail-content figure {
+        width:
+            100%;
+
+        overflow-x:
+            auto;
+    }
+
+
+    .product-more-detail-content table {
+        min-width:
+            750px;
+    }
+
+
+    .product-more-detail-content th,
+    .product-more-detail-content td {
+        padding:
+            12px 14px;
+
+        font-size:
+            11px;
+    }
+
+}

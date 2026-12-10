@@ -254,6 +254,12 @@ export type ProductFaq = {
   answer: string;
 };
 
+export type MoreProductDetail = {
+    id: number;
+    title: string;
+    description: string;
+};
+
 export type ProductDetail = Product & {
   description?: string | null;
 
@@ -272,6 +278,7 @@ export type ProductDetail = Product & {
 
 export type ProductDetailResponse = {
   product: ProductDetail;
+  more_product_details?: MoreProductDetail[];
   related_products: Product[];
 };
 
