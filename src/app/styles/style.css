@@ -5384,7 +5384,7 @@ body {
     background: var(--ss-red)
 }
 
-.product-listing-corner-top {
+/* .product-listing-corner-top {
     left: -8px;
     top: 12px;
     transform: rotate(-45deg)
@@ -5394,7 +5394,7 @@ body {
     right: -8px;
     bottom: 12px;
     transform: rotate(-45deg)
-}
+} */
 
 .product-listing-content {
     padding: 18px 18px 19px
@@ -5646,7 +5646,7 @@ body {
     transform: scale(1.04)
 }
 
-.product-detail-intro-corner {
+/* .product-detail-intro-corner {
     position: absolute;
     left: -20px;
     top: 22px;
@@ -5655,7 +5655,7 @@ body {
     z-index: 4;
     background: var(--ss-red);
     transform: rotate(-45deg)
-}
+} */
 
 .product-detail-intro-content {
     display: flex;
