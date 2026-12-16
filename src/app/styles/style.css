@@ -9180,3 +9180,12 @@ body {
     }
 
 }
+
+@media (min-width:1440px) and (max-width:1960px) {
+    .product-detail-intro-image {
+    background: #0a1522;
+    height: 520px;
+    position: relative;
+    overflow: hidden;
+}
+}
