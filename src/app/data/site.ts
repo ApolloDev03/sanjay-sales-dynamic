@@ -124,7 +124,7 @@ export const HOME_CATEGORIES: ProductCategory[] = [
 
 export const HERO_SLIDES: HeroSlide[] = [
   {
-    image: "/assets/images/hero-1.jpg",
+    image: "/assets/images/hero-10.png",
     alt: "Industrial Welding Solutions",
     kickerIcon: "fa-solid fa-gears",
     kicker: "WELDING • CUTTING • INDUSTRIAL SOLUTIONS",
@@ -136,7 +136,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     buttonHref: "#",
   },
   {
-    image: "/assets/images/hero-2.jpg",
+    image: "/assets/images/hero-11.png",
     alt: "Advanced Welding Machines",
     kickerIcon: "fa-solid fa-screwdriver-wrench",
     kicker: "COMPLETE INDUSTRIAL SOLUTIONS",
@@ -148,7 +148,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     buttonHref: ROUTES.products,
   },
   {
-    image: "/assets/images/hero-3.jpg",
+    image: "/assets/images/hero-12.png",
     alt: "CNC Cutting Solutions",
     kickerIcon: "fa-solid fa-industry",
     kicker: "CNC • PLASMA • CUTTING TECHNOLOGY",

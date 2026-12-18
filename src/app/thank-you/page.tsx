@@ -35,7 +35,7 @@ export default function ThankYouPage() {
             </div>
             <div className={styles.footerNote}>
               <i className="fa-solid fa-headset" aria-hidden="true" /> Need help? Call us at
-              <a href="tel:+919825047028">+91 98250 47028</a>
+              <a href="tel:+919374991103">+91 93749 91103</a>
             </div>
           </div>
         </div>

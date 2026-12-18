@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { api } from "@/lib/api";
 import { useApi } from "@/lib/use-api";
@@ -33,6 +33,16 @@ function ProductDetailRoute() {
 }
 
 function ProductDetailContent({ slug }: { slug: string }) {
+
+    useEffect(() => {
+        window.scrollTo({
+            top: 0,
+            left: 0,
+            behavior: "instant",
+        });
+    }, [slug]);
+
+
     const { data: detail, loading, error } = useApi(() => slug ? api.productDetail(slug) : Promise.reject(new Error("Product slug missing")), [slug]);
     const product = detail?.product;
     const specifications = (product?.specifications ?? [])
