@@ -13,7 +13,7 @@ export default function FloatingContactLauncher() {
             {/* WHATSAPP */}
 
             <a
-                href="https://wa.me/919876543210"
+                href="https://wa.me/919374991103"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ss-contact-action ss-contact-whatsapp"
@@ -32,7 +32,7 @@ export default function FloatingContactLauncher() {
             {/* CALL */}
 
             <a
-                href="tel:+919876543210"
+                href="tel:+919374991103"
                 className="ss-contact-action ss-contact-call"
                 aria-label="Call Us"
             >
@@ -49,7 +49,7 @@ export default function FloatingContactLauncher() {
             {/* EMAIL */}
 
             <a
-                href="mailto:info@sanjaysales.com"
+                href="mailto:san_shah120@yahoo.com"
                 className="ss-contact-action ss-contact-email"
                 aria-label="Email Us"
             >
